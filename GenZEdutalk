@@ -1,0 +1,22 @@
+<nav class="navbar">
+  <div class="logo">Gen Z <span class="accent">Edutalk</span></div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#quizzes">Quizzes</a></li>
+    <li><button class="cta-mini">Join Community</button></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1 class="fade-in">Empowering the <br><span class="gradient-text">Next Generation</span></h1>
+    <p>Innovation | Excellence | Global Impact</p>
+    <div class="hero-btns">
+      <button class="btn-primary">Start Learning</button>
+      <button class="btn-secondary">Explore Courses</button>
+    </div>
+  </div>
+  <div class="hero-image">
+    </div>
+</section>
